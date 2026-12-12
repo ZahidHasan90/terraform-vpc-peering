@@ -28,3 +28,4 @@ variable "instance_type" {
     error_message = "Use a free-tier-eligible instance type."
   }
 }
+variable "internet_cidr" { default = "0.0.0.0/0" }

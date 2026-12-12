@@ -30,7 +30,7 @@ resource "aws_route_table" "this" {
 
 resource "aws_route" "internet" {
   route_table_id         = aws_route_table.this.id
-  destination_cidr_block = "0.0.0.0/0"
+  destination_cidr_block = var.internet_cidr
   gateway_id             = aws_internet_gateway.this.id
 }
 
@@ -42,3 +42,4 @@ resource "aws_route_table_association" "this" {
 output "vpc_id" { value = aws_vpc.this.id }
 output "subnet_id" { value = aws_subnet.this.id }
 output "route_table_id" { value = aws_route_table.this.id }
+variable "internet_cidr" { type = string }

@@ -25,6 +25,7 @@ data "aws_ssm_parameter" "al2023" { name = var.ami_ssm_parameter }
 
 module "vpc_a" {
   source            = "../modules/vpc"
+  internet_cidr     = var.internet_cidr
   name              = "${var.project}-vpc-a"
   vpc_cidr          = var.vpc_a_cidr
   subnet_cidr       = var.vpc_a_subnet_cidr
@@ -33,6 +34,7 @@ module "vpc_a" {
 
 module "vpc_b" {
   source            = "../modules/vpc"
+  internet_cidr     = var.internet_cidr
   name              = "${var.project}-vpc-b"
   vpc_cidr          = var.vpc_b_cidr
   subnet_cidr       = var.vpc_b_subnet_cidr
@@ -80,7 +82,7 @@ resource "aws_security_group" "a" {
     from_port   = 0
     to_port     = 0
     protocol    = "-1"
-    cidr_blocks = ["0.0.0.0/0"]
+    cidr_blocks = [var.internet_cidr]
   }
 }
 
@@ -105,7 +107,7 @@ resource "aws_security_group" "b" {
     from_port   = 0
     to_port     = 0
     protocol    = "-1"
-    cidr_blocks = ["0.0.0.0/0"]
+    cidr_blocks = [var.internet_cidr]
   }
 }
 
