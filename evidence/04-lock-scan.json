@@ -1,0 +1,23 @@
+{
+    "Items": [
+        {
+            "Digest": {
+                "S": "d04474f8c39322b1c4ee7bf90d134a29"
+            },
+            "LockID": {
+                "S": "vpc-peering-tfstate-250237943338-ap-southeast-1/iac/vpc-peering/terraform.tfstate-md5"
+            }
+        },
+        {
+            "LockID": {
+                "S": "vpc-peering-tfstate-250237943338-ap-southeast-1/iac/vpc-peering/terraform.tfstate"
+            },
+            "Info": {
+                "S": "{\"ID\":\"e639a29a-3cff-4958-ae03-ae4a01d95915\",\"Operation\":\"OperationTypeApply\",\"Info\":\"\",\"Who\":\"poridhian@8a77e9c1e9714299\",\"Version\":\"1.5.2\",\"Created\":\"2026-12-12T13:29:02.459464942Z\",\"Path\":\"vpc-peering-tfstate-250237943338-ap-southeast-1/iac/vpc-peering/terraform.tfstate\"}"
+            }
+        }
+    ],
+    "Count": 2,
+    "ScannedCount": 2,
+    "ConsumedCapacity": null
+}

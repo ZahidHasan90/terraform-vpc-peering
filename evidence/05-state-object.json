@@ -1,0 +1,38 @@
+{
+    "Versions": [
+        {
+            "ETag": "\"d04474f8c39322b1c4ee7bf90d134a29\"",
+            "ChecksumAlgorithm": [
+                "CRC64NVME"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 43245,
+            "StorageClass": "STANDARD",
+            "Key": "iac/vpc-peering/terraform.tfstate",
+            "VersionId": "1lsUkiix8YdCb_gh2_v4ZyF1qAd_2van",
+            "IsLatest": true,
+            "LastModified": "2026-12-12T13:28:18+00:00",
+            "Owner": {
+                "ID": "114d5898976713e8fccd53be6c60d1a55c140c8ffa1c8a96dbe4a2d5510d7a4c"
+            }
+        },
+        {
+            "ETag": "\"aeb0f5c6ac5c197401e073b6fe16f713\"",
+            "ChecksumAlgorithm": [
+                "CRC64NVME"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 37353,
+            "StorageClass": "STANDARD",
+            "Key": "iac/vpc-peering/terraform.tfstate",
+            "VersionId": "ZBtSrP5JgdqFBZL.o2QCbAEepKnvrDPH",
+            "IsLatest": false,
+            "LastModified": "2026-12-12T13:28:18+00:00",
+            "Owner": {
+                "ID": "114d5898976713e8fccd53be6c60d1a55c140c8ffa1c8a96dbe4a2d5510d7a4c"
+            }
+        }
+    ],
+    "RequestCharged": null,
+    "Prefix": "iac/vpc-peering/"
+}

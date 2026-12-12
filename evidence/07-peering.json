@@ -1,0 +1,61 @@
+{
+    "VpcPeeringConnections": [
+        {
+            "AccepterVpcInfo": {
+                "CidrBlock": "10.1.0.0/16",
+                "CidrBlockSet": [
+                    {
+                        "CidrBlock": "10.1.0.0/16"
+                    }
+                ],
+                "OwnerId": "250237943338",
+                "PeeringOptions": {
+                    "AllowDnsResolutionFromRemoteVpc": false,
+                    "AllowEgressFromLocalClassicLinkToRemoteVpc": false,
+                    "AllowEgressFromLocalVpcToRemoteClassicLink": false
+                },
+                "VpcId": "vpc-054641e747625f9ca",
+                "Region": "ap-southeast-1"
+            },
+            "RequesterVpcInfo": {
+                "CidrBlock": "10.0.0.0/16",
+                "CidrBlockSet": [
+                    {
+                        "CidrBlock": "10.0.0.0/16"
+                    }
+                ],
+                "OwnerId": "250237943338",
+                "PeeringOptions": {
+                    "AllowDnsResolutionFromRemoteVpc": false,
+                    "AllowEgressFromLocalClassicLinkToRemoteVpc": false,
+                    "AllowEgressFromLocalVpcToRemoteClassicLink": false
+                },
+                "VpcId": "vpc-024f3d2246400f56c",
+                "Region": "ap-southeast-1"
+            },
+            "Status": {
+                "Code": "active",
+                "Message": "Active"
+            },
+            "Tags": [
+                {
+                    "Key": "Project",
+                    "Value": "vpc-peering"
+                },
+                {
+                    "Key": "Name",
+                    "Value": "vpc-peering-a-b"
+                },
+                {
+                    "Key": "ManagedBy",
+                    "Value": "terraform"
+                },
+                {
+                    "Key": "Env",
+                    "Value": "lab"
+                }
+            ],
+            "VpcPeeringConnectionId": "pcx-04ae4de558d3c5f70"
+        }
+    ]
+}

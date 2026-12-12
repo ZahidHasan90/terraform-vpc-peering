@@ -1,0 +1,9 @@
+PING 10.1.1.113 (10.1.1.113) 56(84) bytes of data.
+64 bytes from 10.1.1.113: icmp_seq=1 ttl=127 time=0.734 ms
+64 bytes from 10.1.1.113: icmp_seq=2 ttl=127 time=0.166 ms
+64 bytes from 10.1.1.113: icmp_seq=3 ttl=127 time=0.172 ms
+64 bytes from 10.1.1.113: icmp_seq=4 ttl=127 time=0.169 ms
+
+--- 10.1.1.113 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3094ms
+rtt min/avg/max/mdev = 0.166/0.310/0.734/0.244 ms

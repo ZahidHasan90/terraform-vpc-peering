@@ -1,0 +1,114 @@
+{
+    "RouteTables": [
+        {
+            "Associations": [
+                {
+                    "Main": false,
+                    "RouteTableAssociationId": "rtbassoc-08f9f105d4a66661a",
+                    "RouteTableId": "rtb-080c33a6ca69ad552",
+                    "SubnetId": "subnet-08157be594ba2c90a",
+                    "AssociationState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "PropagatingVgws": [],
+            "RouteTableId": "rtb-080c33a6ca69ad552",
+            "Routes": [
+                {
+                    "DestinationCidrBlock": "10.0.0.0/16",
+                    "GatewayId": "local",
+                    "Origin": "CreateRouteTable",
+                    "State": "active"
+                },
+                {
+                    "DestinationCidrBlock": "10.1.0.0/16",
+                    "Origin": "CreateRoute",
+                    "State": "active",
+                    "VpcPeeringConnectionId": "pcx-04ae4de558d3c5f70"
+                },
+                {
+                    "DestinationCidrBlock": "0.0.0.0/0",
+                    "GatewayId": "igw-00ce07fe2836b5115",
+                    "Origin": "CreateRoute",
+                    "State": "active"
+                }
+            ],
+            "Tags": [
+                {
+                    "Key": "Project",
+                    "Value": "vpc-peering"
+                },
+                {
+                    "Key": "Env",
+                    "Value": "lab"
+                },
+                {
+                    "Key": "ManagedBy",
+                    "Value": "terraform"
+                },
+                {
+                    "Key": "Name",
+                    "Value": "vpc-peering-vpc-a-rt"
+                }
+            ],
+            "VpcId": "vpc-024f3d2246400f56c",
+            "OwnerId": "250237943338"
+        },
+        {
+            "Associations": [
+                {
+                    "Main": false,
+                    "RouteTableAssociationId": "rtbassoc-05d75b395da87f7ce",
+                    "RouteTableId": "rtb-0ed8f53ef6802fa03",
+                    "SubnetId": "subnet-0ee70aaf6c051b7de",
+                    "AssociationState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "PropagatingVgws": [],
+            "RouteTableId": "rtb-0ed8f53ef6802fa03",
+            "Routes": [
+                {
+                    "DestinationCidrBlock": "10.0.0.0/16",
+                    "Origin": "CreateRoute",
+                    "State": "active",
+                    "VpcPeeringConnectionId": "pcx-04ae4de558d3c5f70"
+                },
+                {
+                    "DestinationCidrBlock": "10.1.0.0/16",
+                    "GatewayId": "local",
+                    "Origin": "CreateRouteTable",
+                    "State": "active"
+                },
+                {
+                    "DestinationCidrBlock": "0.0.0.0/0",
+                    "GatewayId": "igw-02e09daee6dad481c",
+                    "Origin": "CreateRoute",
+                    "State": "active"
+                }
+            ],
+            "Tags": [
+                {
+                    "Key": "Env",
+                    "Value": "lab"
+                },
+                {
+                    "Key": "ManagedBy",
+                    "Value": "terraform"
+                },
+                {
+                    "Key": "Name",
+                    "Value": "vpc-peering-vpc-b-rt"
+                },
+                {
+                    "Key": "Project",
+                    "Value": "vpc-peering"
+                }
+            ],
+            "VpcId": "vpc-054641e747625f9ca",
+            "OwnerId": "250237943338"
+        }
+    ]
+}

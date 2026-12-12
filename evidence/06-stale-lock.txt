@@ -1,0 +1,19 @@
+
+Error: Error acquiring the state lock
+
+Error message: ConditionalCheckFailedException: The conditional request
+failed
+Lock Info:
+  ID:        baf83c5a-518f-340b-f875-1ad0167755e9
+  Path:      vpc-peering-tfstate-250237943338-ap-southeast-1/iac/vpc-peering/terraform.tfstate
+  Operation: OperationTypeApply
+  Who:       poridhian@8a77e9c1e9714299
+  Version:   1.5.2
+  Created:   2026-12-12 13:31:34.365175335 +0000 UTC
+  Info:      
+
+
+Terraform acquires a state lock to protect the state from being written
+by multiple users at the same time. Please resolve the issue above and try
+again. For most commands, you can disable locking with the "-lock=false"
+flag, but this is not recommended.

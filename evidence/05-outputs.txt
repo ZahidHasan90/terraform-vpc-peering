@@ -1,0 +1,7 @@
+ec2_a_private_ip = "10.0.1.173"
+ec2_a_public_ip = "47.131.233.230"
+ec2_b_private_ip = "10.1.1.113"
+ec2_b_public_ip = "13.212.219.40"
+peering_id = "pcx-04ae4de558d3c5f70"
+vpc_a_id = "vpc-024f3d2246400f56c"
+vpc_b_id = "vpc-054641e747625f9ca"

@@ -1,0 +1,29 @@
+data.aws_ssm_parameter.al2023: Reading...
+module.vpc_b.aws_vpc.this: Refreshing state... [id=vpc-054641e747625f9ca]
+aws_key_pair.lab: Refreshing state... [id=vpc-peering-key]
+data.aws_availability_zones.available: Reading...
+module.vpc_a.aws_vpc.this: Refreshing state... [id=vpc-024f3d2246400f56c]
+data.aws_ssm_parameter.al2023: Read complete after 0s [id=/aws/service/ami-amazon-linux-latest/al2023-ami-kernel-default-x86_64]
+data.aws_availability_zones.available: Read complete after 0s [id=ap-southeast-1]
+module.vpc_b.aws_subnet.this: Refreshing state... [id=subnet-0ee70aaf6c051b7de]
+aws_security_group.b: Refreshing state... [id=sg-0baaf52b9a3d99ab4]
+module.vpc_b.aws_route_table.this: Refreshing state... [id=rtb-0ed8f53ef6802fa03]
+module.vpc_b.aws_internet_gateway.this: Refreshing state... [id=igw-02e09daee6dad481c]
+module.vpc_a.aws_subnet.this: Refreshing state... [id=subnet-08157be594ba2c90a]
+aws_vpc_peering_connection.a_b: Refreshing state... [id=pcx-04ae4de558d3c5f70]
+module.vpc_a.aws_internet_gateway.this: Refreshing state... [id=igw-00ce07fe2836b5115]
+module.vpc_a.aws_route_table.this: Refreshing state... [id=rtb-080c33a6ca69ad552]
+aws_security_group.a: Refreshing state... [id=sg-0a86b7ac30338a38d]
+module.vpc_b.aws_route.internet: Refreshing state... [id=r-rtb-0ed8f53ef6802fa031080289494]
+module.vpc_b.aws_route_table_association.this: Refreshing state... [id=rtbassoc-05d75b395da87f7ce]
+aws_instance.b: Refreshing state... [id=i-0014a299d1107edcc]
+module.vpc_a.aws_route.internet: Refreshing state... [id=r-rtb-080c33a6ca69ad5521080289494]
+module.vpc_a.aws_route_table_association.this: Refreshing state... [id=rtbassoc-08f9f105d4a66661a]
+aws_route.b_to_a: Refreshing state... [id=r-rtb-0ed8f53ef6802fa03179966490]
+aws_instance.a: Refreshing state... [id=i-09ac73fb87f68ec6f]
+aws_route.a_to_b[0]: Refreshing state... [id=r-rtb-080c33a6ca69ad5523322942084]
+
+No changes. Your infrastructure matches the configuration.
+
+Terraform has compared your real infrastructure against your configuration
+and found no differences, so no changes are needed.
